@@ -1,16 +1,56 @@
-# React + Vite
+# CLOVAR – Online Clothing Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CLOVAR is a modern online clothing store developed using React and Firebase.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+CLOVAR aims to provide customers with a simple and convenient online shopping experience through a clean and user-friendly interface.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- CSS
+- Firebase Authentication
+- Vite
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- User Registration
+- Firebase Authentication
+- Responsive User Interface
+- Modern Clothing Store Design
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   `git clone https://github.com/Md-Muntasir-Mahmud/clovar-store.git`
+
+2. Navigate to the project folder:
+
+   `cd clovar-store`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+## Firebase Configuration
+
+This project uses Firebase for user authentication.
+
+To run the project, configure your Firebase project credentials in `src/firebase.js`.
+
+## Developer
+
+**Md. Muntasir Mahmud**
+
+GitHub: https://github.com/Md-Muntasir-Mahmud
+
+## License
+
+This project was developed for academic purposes.

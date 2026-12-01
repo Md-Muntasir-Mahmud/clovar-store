@@ -173,7 +173,9 @@ setMessage("Account created successfully!");
 
       <div className="form-box">
 
-        <h1>CLOVAR</h1>
+       <h1 className="font-bold text-[#222222]">
+  CLOVAR
+</h1>
         <p className="tagline">LUXURY IN BUDGET</p>
 
         <h2>{isLogin ? "Welcome Back" : "Create Account"}</h2>

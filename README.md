@@ -1,56 +1,53 @@
-# CLOVAR – Online Clothing Store
+# CLOVAR Store — Authentication System
 
-CLOVAR is a modern online clothing store developed using React and Firebase.
-
-## About the Project
-
-CLOVAR aims to provide customers with a simple and convenient online shopping experience through a clean and user-friendly interface.
+A React-based authentication application for CLOVAR, built as part of my university React development assignment.
 
 ## Technologies Used
-
 - React.js
+- Vite
+- Tailwind CSS
+- Firebase Authentication
 - JavaScript
 - CSS
-- Firebase Authentication
-- Vite
 
 ## Features
+- User registration
+- User login
+- Email and password authentication
+- Form validation
+- Password confirmation
+- User profile display
+- Logout functionality
+- Authentication state management
 
-- User Registration
-- Firebase Authentication
-- Responsive User Interface
-- Modern Clothing Store Design
+## Installation
 
-## Installation and Setup
+Clone the repository:
 
-1. Clone the repository:
+```bash
+git clone https://github.com/Md-Muntasir-Mahmud/clovar-store.git
+```
 
-   `git clone https://github.com/Md-Muntasir-Mahmud/clovar-store.git`
+Install dependencies:
 
-2. Navigate to the project folder:
+```bash
+npm install
+```
 
-   `cd clovar-store`
+Start the development server:
 
-3. Install dependencies:
+```bash
+npm run dev
+```
 
-   `npm install`
+## Build
 
-4. Start the development server:
-
-   `npm run dev`
-
-## Firebase Configuration
-
-This project uses Firebase for user authentication.
-
-To run the project, configure your Firebase project credentials in `src/firebase.js`.
+```bash
+npm run build
+```
 
 ## Developer
+Muntasir Mahmud
 
-**Md. Muntasir Mahmud**
-
-GitHub: https://github.com/Md-Muntasir-Mahmud
-
-## License
-
-This project was developed for academic purposes.
+## Project
+CLOVAR — Luxury in Budget
